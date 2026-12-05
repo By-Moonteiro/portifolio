@@ -1,138 +1,674 @@
-%PDF-1.4
-%ï¿½ï¿½ï¿½ï¿½ ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R ]
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 13 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (mailto:moonteiro.dev@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 215.8544 746.834 241.918 757.874 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (mailto\072wagner\100moonteiro\056com\056br)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 282.83 746.83 393.91 757.87 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://moonteiro.com.br)
->> /Border [ 0 0 0 ] /Rect [ 255.3684 746.834 289.114 757.874 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057moonteiro\056com\056br)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 145.12 735.83 216.7 746.87 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/By-Moonteiro)
->> /Border [ 0 0 0 ] /Rect [ 302.5644 746.834 331.1948 757.874 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057By\055Moonteiro)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 230.15 735.83 332.4 746.87 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://linkedin.com/in/moonteiro)
->> /Border [ 0 0 0 ] /Rect [ 344.6452 746.834 379.4212 757.874 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057linkedin\056com\057in\057moonteiro)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 345.85 735.83 450.16 746.87 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/By-Moonteiro/e-commerce-api)
->> /Border [ 0 0 0 ] /Rect [ 54.18898 505.974 82.19698 516.774 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057By\055Moonteiro\057e\055commerce\055api)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 54.19 483.47 82.2 494.27 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://e-commerce-backend-782l.onrender.com)
->> /Border [ 0 0 0 ] /Rect [ 95.35498 505.974 123.363 516.774 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057e\055commerce\055backend\055782l\056onrender\056com\057docs)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 95.36 483.47 155.88 494.27 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://e-commerce-backend-782l.onrender.com/docs)
->> /Border [ 0 0 0 ] /Rect [ 136.521 505.974 197.046 516.774 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057By\055Moonteiro\057bookshelf\055project)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 54.19 331.85 82.2 342.85 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 11 0 obj
 <<
+/Type /Annot
+/Subtype /Link
+/Rect [ 201.36 746.83 269.38 757.87 ]
+/Border [ 0 0 0 ]
 /A <<
-/S /URI /Type /Action /URI (https://github.com/By-Moonteiro/bookshelf-project)
->> /Border [ 0 0 0 ] /Rect [ 54.18898 379.349 82.19698 390.349 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (tel\072\0535575991383992)
+>>
+/P 3 0 R
 >>
 endobj
 12 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R ] /Contents 16 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/Length 7725
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 54.18898 775.874 cm
+q
+.12549 .211765 .301961 rg
+BT 1 0 0 1 0 3 Tm /F2 23 Tf 26 TL 125.8958 0 Td (WAGNER MONTEIRO) Tj T* -125.8958 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 761.874 cm
+q
+BT 1 0 0 1 0 2.2 Tm 77.83082 0 Td 13 TL /F2 10.8 Tf .192157 .364706 .490196 rg (DESENVOLVEDOR DE SOFTWARE) Tj ( ) Tj ( ) Tj (|) Tj ( ) Tj ( ) Tj (BACKEND & FULL STACK) Tj T* -77.83082 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 746.874 cm
+q
+BT 1 0 0 1 0 1.8 Tm 78.4238 0 Td 11 TL /F1 9.2 Tf .090196 .411765 .666667 rg (\(75\) 99138-3992) Tj (  ) Tj (\177) Tj (  ) Tj (wagner@moonteiro.com.br) Tj (  ) Tj (\177) Tj (  ) Tj (Portf\363lio) Tj (  ) Tj (\177) Tj (  ) Tj (GitHub) Tj (  ) Tj (\177) Tj (  ) Tj (LinkedIn) Tj T* -78.4238 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 725.874 cm
+q
+.192157 .364706 .490196 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (RESUMO PROFISSIONAL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 722.274 cm
+q
+.6 w
+1 J
+.721569 .784314 .835294 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 54.18898 657.274 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 51.2 Tm /F1 9.8 Tf 12.2 TL (Estudante de Engenharia de Software com foco em desenvolvimento backend e pr\341tica em projetos Full Stack.) Tj T* (Desenvolvo aplica\347\365es com TypeScript, Node.js e NestJS, atuando na constru\347\343o de APIs REST, modelagem) Tj T* (e persist\352ncia de dados, valida\347\343o e regras de neg\363cio. Tamb\351m desenvolvo interfaces com React e Next.js e) Tj T* (tenho experi\352ncia integrando aplica\347\365es e publicando projetos. Busco uma oportunidade como Desenvolvedor) Tj T* (Backend ou Full Stack J\372nior para contribuir e evoluir em equipe.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 639.274 cm
+q
+.192157 .364706 .490196 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (COMPET\312NCIAS T\311CNICAS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 635.674 cm
+q
+.6 w
+1 J
+.721569 .784314 .835294 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 54.18898 620.174 cm
+q
+BT 1 0 0 1 0 1.95 Tm 11.5 TL /F2 9.55 Tf .12549 .211765 .301961 rg (Linguagens:) Tj /F1 9.55 Tf .14902 .203922 .258824 rg ( ) Tj ( ) Tj (TypeScript, JavaScript) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 595.174 cm
+q
+BT 1 0 0 1 0 13.45 Tm 11.5 TL /F2 9.55 Tf .12549 .211765 .301961 rg (Backend:) Tj /F1 9.55 Tf .14902 .203922 .258824 rg ( ) Tj ( ) Tj (Node.js, NestJS, Fastify, APIs REST, arquitetura modular, Repository Pattern,) Tj T* (inje\347\343o de depend\352ncias, JWT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 581.674 cm
+q
+BT 1 0 0 1 0 1.95 Tm 11.5 TL /F2 9.55 Tf .12549 .211765 .301961 rg (Frontend:) Tj /F1 9.55 Tf .14902 .203922 .258824 rg ( ) Tj ( ) Tj (React, Next.js \(App Router\), Tailwind CSS, React Hook Form, Axios) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 568.174 cm
+q
+BT 1 0 0 1 0 1.95 Tm 11.5 TL /F2 9.55 Tf .12549 .211765 .301961 rg (Dados e valida\347\343o:) Tj /F1 9.55 Tf .14902 .203922 .258824 rg ( ) Tj ( ) Tj (PostgreSQL, Prisma ORM, modelagem relacional, transa\347\365es, Zod) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 543.174 cm
+q
+BT 1 0 0 1 0 13.45 Tm 11.5 TL /F2 9.55 Tf .12549 .211765 .301961 rg (Ferramentas e pr\341ticas:) Tj /F1 9.55 Tf .14902 .203922 .258824 rg ( ) Tj ( ) Tj (Git, GitHub, Docker Compose, pnpm, Swagger/OpenAPI, Scalar, deploy com Vercel e) Tj T* (Render, branches, merges e Pull Requests; conhecimentos iniciais em testes com Vitest) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 525.174 cm
+q
+.192157 .364706 .490196 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (PROJETOS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 521.574 cm
+q
+.6 w
+1 J
+.721569 .784314 .835294 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 54.18898 506.274 cm
+q
+BT 1 0 0 1 0 2.2 Tm 11.3 TL /F2 9.1 Tf .12549 .211765 .301961 rg (E-commerce API) Tj /F1 9.1 Tf .32549 .380392 .439216 rg ( ) Tj ( ) Tj (|) Tj ( ) Tj ( ) Tj (TypeScript, NestJS 12, Fastify, Prisma, PostgreSQL \(Neon\), Zod, JWT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 494.274 cm
+q
+BT 1 0 0 1 0 2 Tm 11 TL /F1 9 Tf .090196 .411765 .666667 rg (GitHub) Tj .14902 .203922 .258824 rg (  ) Tj (\177) Tj (  ) Tj .090196 .411765 .666667 rg (Documenta\347\343o) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 468.274 cm
+q
+BT 1 0 0 1 10 13.45 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\177) Tj ( ) Tj ( ) Tj (Desenvolvi uma API REST para gerenciamento de produtos, categorias, usu\341rios e pedidos, com persist\352ncia) Tj T* 8 0 Td (em PostgreSQL.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 443.274 cm
+q
+BT 1 0 0 1 10 13.45 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\177) Tj ( ) Tj ( ) Tj (Adicionei autentica\347\343o com JWT \(Access Token\), hash de senhas com Argon2 e prote\347\343o global de rotas) Tj T* 8 0 Td (com Guard do NestJS, liberando o acesso p\372blico com o decorator @Public\(\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 418.274 cm
+q
+BT 1 0 0 1 10 13.45 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\177) Tj ( ) Tj ( ) Tj (Implementei filtros, valida\347\343o e regras de neg\363cio, incluindo controle de estoque e c\341lculo dos valores dos) Tj T* 8 0 Td (pedidos no servidor.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 393.274 cm
+q
+BT 1 0 0 1 10 13.45 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\177) Tj ( ) Tj ( ) Tj (Utilizei transa\347\365es para manter a consist\352ncia dos dados na cria\347\343o e no cancelamento de pedidos; documentei) Tj T* 8 0 Td (os endpoints com Swagger e Scalar.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 368.274 cm
+q
+BT 1 0 0 1 10 13.45 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\177) Tj ( ) Tj ( ) Tj (Configurei o ambiente local com Docker Compose e publiquei a API no Render, utilizando PostgreSQL) Tj T* 8 0 Td (hospedado no Neon.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 353.974 cm
+q
+BT 1 0 0 1 0 2.2 Tm 11.3 TL /F2 9.1 Tf .12549 .211765 .301961 rg (Bookshelf \227 Minha Estante) Tj /F1 9.1 Tf .32549 .380392 .439216 rg ( ) Tj ( ) Tj (|) Tj ( ) Tj ( ) Tj (TypeScript, NestJS 12, Fastify, Prisma 7, PostgreSQL, Next.js 16, React 19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 341.974 cm
+q
+.090196 .411765 .666667 rg
+BT 1 0 0 1 0 2 Tm /F1 9 Tf 11 TL (GitHub) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 315.974 cm
+q
+BT 1 0 0 1 10 13.45 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\177) Tj ( ) Tj ( ) Tj (Desenvolvi uma aplica\347\343o Full Stack para organiza\347\343o de uma biblioteca pessoal, integrando uma API REST a) Tj T* 8 0 Td (uma interface web.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 302.474 cm
+q
+BT 1 0 0 1 10 1.95 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\177) Tj ( ) Tj ( ) Tj (Implementei cadastro, consulta, edi\347\343o e remo\347\343o de livros, filtros por status e valida\347\343o com Zod.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 288.974 cm
+q
+BT 1 0 0 1 10 1.95 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\177) Tj ( ) Tj ( ) Tj (Constru\355 a interface em Next.js com formul\341rios, confirma\347\343o de exclus\343o e estados de carregamento e erro.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 270.974 cm
+q
+.192157 .364706 .490196 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (FORMA\307\303O ACAD\312MICA) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 267.374 cm
+q
+.6 w
+1 J
+.721569 .784314 .835294 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 54.18898 251.174 cm
+q
+BT 1 0 0 1 0 2.4 Tm 12.2 TL /F2 9.8 Tf .14902 .203922 .258824 rg (Engenharia de Software) Tj /F1 9.8 Tf ( \227 Centro Universit\341rio Internacional \(UNINTER\)) Tj ( ) Tj ( ) Tj (|) Tj ( ) Tj ( ) Tj (2026 \226 atual) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 233.174 cm
+q
+.192157 .364706 .490196 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (IDIOMAS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 229.574 cm
+q
+.6 w
+1 J
+.721569 .784314 .835294 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 54.18898 213.374 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.4 Tm /F1 9.8 Tf 12.2 TL (Ingl\352s: A2 \227 leitura de documenta\347\343o t\351cnica e comunica\347\343o escrita b\341sica.) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 13 0 obj
 <<
-/PageMode /UseNone /Pages 15 0 R /Type /Catalog
+/F1 14 0 R
+/F2 15 0 R
 >>
 endobj
 14 0 obj
 <<
-/Author (Wagner Monteiro) /CreationDate (D:20261106110704+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261106110704+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Curr\355culo \204 Wagner Monteiro) /Trapped /False
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 15 0 obj
 <<
-/Count 1 /Kids [ 12 0 R ] /Type /Pages
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 16 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2547
+/Author (Wagner Monteiro)
+/CreationDate (D\07220261106110704\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261106110704\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Curr\355culo \204 Wagner Monteiro)
+/Trapped /False
+>>
+endobj
+17 0 obj
+<<
+/Length 7874
 >>
 stream
-GauHMgN):E&q0LUjO8j1K@Wl1CZYqUgd@,3*l'oN)nZlZ^u^k]9M)P%2tl8jX+Wa4_._GDgL2>&\n%DFSBMUs0)cL^5=tpYB(3u$!Fio^"iN<8R,("e]D28TCe$Op6$tod_=JYapM?@S:CUboFo[7gM!$g,=BuQL"Q]C\=!YCP/=7`nJI/3M2DAFE4AId3_"$sjC^HGXofeAP$/CP2ZZ%lAIt62sbl.njS&8("5OnK8>V=^Qe_&\79XVXu)8=Yoc#Ot:.2e@DUhf`t.Y@jNEBI4;[Cr^NL)h[Z:`6b_K[Xo4AUO(q*/l7!#[od.T)I3/KNcSmBRKa@fZgI's,V+UJ:GB-rQPdFBD?nQ@oK`NFL9j;3YJ8V!X(f.?,tge84jm/"GX@dd4J?Rm&ds+p#Ba$_iG,cnQ+eScu\2lbr^,9k,Z&S=tpiV`dZqCn&=;AW#M=WA]nMn2g@]F(Vh^DNd/]k7t%(KpX0^--fO^sFprSYnb$i^*KEY'RnBKCAAA@m1:Zh46U"io*m3JO=EqPs&KB*,NZ$J'q/hba'b[a!Zt/+*pa([ZWT@F+X"@+D-PL!lCB^U3FF;uQJ'cOcQ&<`NV1r/he1o2<@S,%=_3.*OY$(Td-)^%_<35Y'.N(VuJX)#oYQXE-/:A0$'2M`!$Wtd>.nc5EJE%i:AJmQbXFfj1\qj4o*%)UXW5]+9S!Z]fDV6'lP/B&gjm;l!9d@b=Gm?fJac+7K[i)G%s#fZKbmTsm"f)h;VcbX1Ek6)o-%,0!QiS+Ef%KG]i#4=UUN?o&9P-E1k@fQ+.b.hQV8t^e6t<s,qm@83[[&aK6W1?nNZN1K^l0TJS5*h1M@tOVNOBa!(le+Br^um&H)X5m39/`M:_(2Q6I!NPPZC!KJg)!=F\b0V8FacAOVr+<A8%;RTcc61LII*+0=<C"d`s1T^'A!ZOQ'lt'8tghDL#j:KnKo#)T#bM7DU;<`)%>"Kh2/Jn-q2!]=ht`Fh`<@kk3!*GN!@U&TcGDp84K88UiS`pSMe<E=DR^6dY0<j@%-"*1_/-iDa%p(lhO8aU);'q/0K2A#@q_>.HC`X(`qJr/aY<dIN\hdIOjP=C$+]elug/<G$ncW3Qm+c7[\OBpSA@pJ*<?JP(%/SE0p#01L*s;q\tmH=W!lY[e];V2DMD4<.+(]rc:X-&1":nBbmFZcaE]bMHh5'2`/?R=FF.-K=PO`uNm,,$'"Dr%>oh\/$hcbeA)E7WC)+><`t'I#?V<+JHLNLHCX[CWWH'hK7[NndMk]G]MPiI:AQ<M:jncE<gO.Uff:'G2Q_:f`DDk3e;opf`.9C0I`uq6)rDD<,"A59`CJoa$Qd.AMr"hJ\[)*ckjenA?5m&FG"b/51B1na^<%)!>mb?,GI4i0IC9!>nb^(-6jc<[\JWbH7Hfe$Nr,/:nT+.Xu677.I*KI+^e,Y^F@0I?r9Ma)$V/&pu7_$N#W(=$1J=(?WqtteWS;Ff`Nb5cf&]qJgqb`1:lpE'b9aBn"gKs?-1g4&inuDiC=#.;)V@@Yi\+17&uhkq9"$q2Z-A+,L1A;)ei8U3q$O?=A->=^u=H/#VcpNQq13aC):#Yk7eaZ'YDrW>[pZI,@67p;[p`>9+Q,`][,"M.WcT]jhgVVfpJ%c@7G"rkbDMXG#_^\Pu)5$2a2Cr3S/C"3gs[9Z;/>k_A&3"`W&i41Z[Ct(![E1l;_6\JCd5eWc95nAq1=pEa;nMP]0HE<tJ=o5N\$?LUF'BD7o_e!"G,dbS1&9_huLFCu7.L$73RC=r$S=j;)`8X:%_'3%In:`DI3l\d0?0/$Q!Nf7un6;2%t7`oIe>b;OU55M`%$Eusq&,?T_[>e3n/\k`WD)qX;q:c[?rkoL?UX,\fINP,md=3VIQ5^pV-AY:c,Lm`;(FL`"9BpAh/,tV@GAB-S6G(7*DogQIOlTueMfGZ(EY*=Q@TZC;pAcYa$MWdkVaoFo<.V:?@209eJ&%"]o*^k`r;Uo(]:eAA)/lp=Vm'l#d/$*-b#8XLNDOMX%o(7K"R,uIphNmt4ZQ4:5^=u`I`3&<@'!qYYoCp%j-AWn2\0JnS)sb02nrA`Ue.b-.2<s?@.U`#65%W(K\Y^ge@A?t(',MWO=6(p,(sc>3<$bm5(MPSO&*0FUmZ(]5R4[.&XlUM<$*:RpcTC\f7$m+X;KR$S/)hO!/50PJ*_Aa%VO0S^b1UeGCkMqMMnD$tD<^\CeX:CWeI-Vhc:Qo=+$BDMnK"c/[i^n;<PXkIO>89EWiXQtXgh&n0#YII]k/"$(tb9An3KGg'(V>>n;3ChJ&%lGeKXe=mE%5/Xh?_IMLX1oHMu\cSTNZtqn3dEg9k[.gi)&SR(dd=rAE+UTO`7e>\8!UN6REU.+e%!?Jr-5nU78a,.LGEP:@4:XfZ$1>U%u^p=ONCO+sE431580rMmj'R]bA^e]5]"H'D#^Gfth`3#IZogDjLfY5=ghW+cM0(F6->*c14mm,c&;?,rsMbC5/:=kYQA>T_(eZaV%Q*Dj]qM,L,Rd'"1A[)!A+__Nl8&l=n?nBk\DL5Z'5osQTJ~>endstream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 54.18898 775.874 cm
+q
+.12549 .211765 .301961 rg
+BT 1 0 0 1 0 3 Tm /F2 23 Tf 26 TL 125.8958 0 Td (WAGNER MONTEIRO) Tj T* -125.8958 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 761.874 cm
+q
+BT 1 0 0 1 0 2.2 Tm 77.83082 0 Td 13 TL /F2 10.8 Tf .192157 .364706 .490196 rg (DESENVOLVEDOR DE SOFTWARE) Tj ( ) Tj ( ) Tj (|) Tj ( ) Tj ( ) Tj (BACKEND & FULL STACK) Tj T* -77.83082 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 746.874 cm
+q
+BT 1 0 0 1 0 1.8 Tm 147.1754 0 Td 11 TL /F1 9.2 Tf .090196 .411765 .666667 rg (\(75\) 99138-3992) Tj (  ) Tj (\225) Tj (  ) Tj (wagner@moonteiro.com.br) Tj T* -147.1754 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 735.874 cm
+q
+BT 1 0 0 1 0 1.8 Tm 90.9312 0 Td 11 TL /F1 9.2 Tf .090196 .411765 .666667 rg (moonteiro.com.br) Tj (  ) Tj (\225) Tj (  ) Tj (github.com/By-Moonteiro) Tj (  ) Tj (\225) Tj (  ) Tj (linkedin.com/in/moonteiro) Tj T* -90.9312 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 714.874 cm
+q
+.192157 .364706 .490196 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (RESUMO PROFISSIONAL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 711.274 cm
+q
+.6 w
+1 J
+.721569 .784314 .835294 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 54.18898 646.274 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 51.2 Tm /F1 9.8 Tf 12.2 TL (Estudante de Engenharia de Software com foco em desenvolvimento backend e pr\341tica em projetos Full Stack.) Tj T* (Desenvolvo aplica\347\365es com TypeScript, Node.js e NestJS, atuando na constru\347\343o de APIs REST, modelagem) Tj T* (e persist\352ncia de dados, valida\347\343o e regras de neg\363cio. Tamb\351m desenvolvo interfaces com React e Next.js e) Tj T* (tenho experi\352ncia integrando aplica\347\365es e publicando projetos. Busco uma oportunidade como Desenvolvedor) Tj T* (Backend ou Full Stack J\372nior para contribuir e evoluir em equipe.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 628.274 cm
+q
+.192157 .364706 .490196 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (COMPET\312NCIAS T\311CNICAS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 624.674 cm
+q
+.6 w
+1 J
+.721569 .784314 .835294 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 54.18898 609.174 cm
+q
+BT 1 0 0 1 0 1.95 Tm 11.5 TL /F2 9.55 Tf .12549 .211765 .301961 rg (Linguagens:) Tj /F1 9.55 Tf .14902 .203922 .258824 rg ( ) Tj ( ) Tj (TypeScript, JavaScript) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 584.174 cm
+q
+BT 1 0 0 1 0 13.45 Tm 11.5 TL /F2 9.55 Tf .12549 .211765 .301961 rg (Backend:) Tj /F1 9.55 Tf .14902 .203922 .258824 rg ( ) Tj ( ) Tj (Node.js, NestJS, Fastify, APIs REST, arquitetura modular, Repository Pattern,) Tj T* (inje\347\343o de depend\352ncias, JWT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 570.674 cm
+q
+BT 1 0 0 1 0 1.95 Tm 11.5 TL /F2 9.55 Tf .12549 .211765 .301961 rg (Frontend:) Tj /F1 9.55 Tf .14902 .203922 .258824 rg ( ) Tj ( ) Tj (React, Next.js \(App Router\), Tailwind CSS, React Hook Form, Axios) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 557.174 cm
+q
+BT 1 0 0 1 0 1.95 Tm 11.5 TL /F2 9.55 Tf .12549 .211765 .301961 rg (Dados e valida\347\343o:) Tj /F1 9.55 Tf .14902 .203922 .258824 rg ( ) Tj ( ) Tj (PostgreSQL, Prisma ORM, modelagem relacional, transa\347\365es, Zod) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 532.174 cm
+q
+BT 1 0 0 1 0 13.45 Tm 11.5 TL /F2 9.55 Tf .12549 .211765 .301961 rg (Ferramentas e pr\341ticas:) Tj /F1 9.55 Tf .14902 .203922 .258824 rg ( ) Tj ( ) Tj (Git, GitHub, Docker Compose, pnpm, Swagger/OpenAPI, Scalar, deploy com Vercel e) Tj T* (Render, branches, merges e Pull Requests; conhecimentos iniciais em testes com Vitest) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 514.174 cm
+q
+.192157 .364706 .490196 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (PROJETOS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 510.574 cm
+q
+.6 w
+1 J
+.721569 .784314 .835294 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 54.18898 495.274 cm
+q
+BT 1 0 0 1 0 2.2 Tm 11.3 TL /F2 9.1 Tf .12549 .211765 .301961 rg (E-commerce API) Tj /F1 9.1 Tf .32549 .380392 .439216 rg ( ) Tj ( ) Tj (|) Tj ( ) Tj ( ) Tj (TypeScript, NestJS 12, Fastify, Prisma 6, PostgreSQL \(Neon\), Zod, JWT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 483.274 cm
+q
+BT 1 0 0 1 0 2 Tm 11 TL /F1 9 Tf .090196 .411765 .666667 rg (GitHub) Tj .14902 .203922 .258824 rg (  ) Tj (\225) Tj (  ) Tj .090196 .411765 .666667 rg (Documenta\347\343o) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 457.274 cm
+q
+BT 1 0 0 1 10 13.45 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\225) Tj ( ) Tj ( ) Tj (Desenvolvi uma API REST para gerenciamento de produtos, categorias, usu\341rios e pedidos, com persist\352ncia) Tj T* 8 0 Td (em PostgreSQL.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 432.274 cm
+q
+BT 1 0 0 1 10 13.45 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\225) Tj ( ) Tj ( ) Tj (Adicionei autentica\347\343o com JWT \(Access Token\), hash de senhas com Argon2 e prote\347\343o global de rotas) Tj T* 8 0 Td (com Guard do NestJS, liberando o acesso p\372blico com o decorator @Public\(\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 407.274 cm
+q
+BT 1 0 0 1 10 13.45 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\225) Tj ( ) Tj ( ) Tj (Implementei filtros, valida\347\343o e regras de neg\363cio, incluindo controle de estoque e c\341lculo dos valores dos) Tj T* 8 0 Td (pedidos no servidor.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 382.274 cm
+q
+BT 1 0 0 1 10 13.45 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\225) Tj ( ) Tj ( ) Tj (Utilizei transa\347\365es para manter a consist\352ncia dos dados na cria\347\343o e no cancelamento de pedidos; documentei) Tj T* 8 0 Td (os endpoints com Swagger e Scalar.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 357.274 cm
+q
+BT 1 0 0 1 10 13.45 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\225) Tj ( ) Tj ( ) Tj (Configurei o ambiente local com Docker Compose e publiquei a API no Render, utilizando PostgreSQL) Tj T* 8 0 Td (hospedado no Neon.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 342.974 cm
+q
+BT 1 0 0 1 0 2.2 Tm 11.3 TL /F2 9.1 Tf .12549 .211765 .301961 rg (Bookshelf \227 Minha Estante) Tj /F1 9.1 Tf .32549 .380392 .439216 rg ( ) Tj ( ) Tj (|) Tj ( ) Tj ( ) Tj (TypeScript, NestJS 12, Fastify, Prisma 7, PostgreSQL, Next.js 16, React 19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 330.974 cm
+q
+.090196 .411765 .666667 rg
+BT 1 0 0 1 0 2 Tm /F1 9 Tf 11 TL (GitHub) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 304.974 cm
+q
+BT 1 0 0 1 10 13.45 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\225) Tj ( ) Tj ( ) Tj (Desenvolvi uma aplica\347\343o Full Stack para organiza\347\343o de uma biblioteca pessoal, integrando uma API REST a) Tj T* 8 0 Td (uma interface web.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 291.474 cm
+q
+BT 1 0 0 1 10 1.95 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\225) Tj ( ) Tj ( ) Tj (Implementei cadastro, consulta, edi\347\343o e remo\347\343o de livros, filtros por status e valida\347\343o com Zod.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 277.974 cm
+q
+BT 1 0 0 1 10 1.95 Tm -8 0 Td 11.5 TL /F1 9.55 Tf .14902 .203922 .258824 rg (\225) Tj ( ) Tj ( ) Tj (Constru\355 a interface em Next.js com formul\341rios, confirma\347\343o de exclus\343o e estados de carregamento e erro.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 259.974 cm
+q
+.192157 .364706 .490196 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (FORMA\307\303O ACAD\312MICA) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 256.374 cm
+q
+.6 w
+1 J
+.721569 .784314 .835294 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 54.18898 240.174 cm
+q
+BT 1 0 0 1 0 2.4 Tm 12.2 TL /F2 9.8 Tf .14902 .203922 .258824 rg (Engenharia de Software) Tj /F1 9.8 Tf ( \227 Centro Universit\341rio Internacional \(UNINTER\)) Tj ( ) Tj ( ) Tj (|) Tj ( ) Tj ( ) Tj (2026 \226 atual) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 222.174 cm
+q
+.192157 .364706 .490196 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (IDIOMAS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 218.574 cm
+q
+.6 w
+1 J
+.721569 .784314 .835294 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 54.18898 202.374 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.4 Tm /F1 9.8 Tf 12.2 TL (Ingl\352s: A2 \227 leitura de documenta\347\343o t\351cnica e comunica\347\343o escrita b\341sica.) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 xref
-0 17
+0 18
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000500 00000 n 
-0000000677 00000 n 
-0000000858 00000 n 
-0000001041 00000 n 
-0000001237 00000 n 
-0000001430 00000 n 
-0000001628 00000 n 
-0000001828 00000 n 
-0000002096 00000 n 
-0000002166 00000 n 
-0000002469 00000 n 
-0000002530 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000405 00000 n 
+0000000591 00000 n 
+0000000773 00000 n 
+0000000965 00000 n 
+0000001160 00000 n 
+0000001374 00000 n 
+0000001593 00000 n 
+0000001808 00000 n 
+0000001986 00000 n 
+0000009764 00000 n 
+0000009808 00000 n 
+0000009916 00000 n 
+0000010029 00000 n 
+0000010368 00000 n 
 trailer
 <<
-/ID 
-[<13ee9430d171790b35b0c3a01c86ea5e><13ee9430d171790b35b0c3a01c86ea5e>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 14 0 R
-/Root 13 0 R
-/Size 17
+/Size 18
+/Root 1 0 R
+/Info 16 0 R
+/ID [ <13ee9430d171790b35b0c3a01c86ea5e> <13ee9430d171790b35b0c3a01c86ea5e> ]
 >>
 startxref
-5169
+18295
 %%EOF

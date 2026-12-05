@@ -87,9 +87,9 @@ export default function Contact({ title, heading, subheading }: ContactProps) {
           >
             {[
               {
-                href: "mailto:moonteiro.dev@gmail.com",
+                href: "mailto:wagner@moonteiro.com.br",
                 icon: <Mail size={15} style={{ color: "var(--accent)" }} />,
-                label: "moonteiro.dev@gmail.com",
+                label: "wagner@moonteiro.com.br",
               },
               {
                 href: "https://github.com/By-Moonteiro",
