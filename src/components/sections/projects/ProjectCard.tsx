@@ -1,16 +1,18 @@
 "use client";
 
+import { ArrowRight, CheckCircle2, ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
-import { ExternalLink } from "lucide-react";
-import type { Project } from "./types";
 import { Link } from "@/i18n/routing";
 import { motion, easeOut } from "framer-motion";
+import ProjectPreview from "./ProjectPreview";
+import type { Project, ProjectSectionCopy } from "./types";
 
 interface Props {
   project: Project;
-  viewDetails: string;
-  repo: string;
-  demo: string;
+  index: number;
+  actions: ProjectSectionCopy["actions"];
+  previewCopy: ProjectSectionCopy["preview"];
+  technologies: string;
   doneLabel: string;
 }
 
@@ -25,155 +27,203 @@ const cardVariants = {
 
 export default function ProjectCard({
   project,
-  viewDetails,
-  repo,
-  demo,
+  index,
+  actions,
+  previewCopy,
+  technologies,
   doneLabel,
 }: Props) {
+  const previewOrder = index % 2 === 0 ? "lg:order-2" : "lg:order-1";
+  const informationOrder = index % 2 === 0 ? "lg:order-1" : "lg:order-2";
+  const identityOrder = index % 2 === 0 ? "order-2" : "order-1";
+  const statusOrder = index % 2 === 0 ? "order-1" : "order-2";
+
   return (
-    <motion.div
+    <motion.article
       variants={cardVariants}
-      className="flex flex-col gap-4 p-6 rounded-sm transition-all duration-300 cursor-default"
+      aria-labelledby={`${project.slug}-title`}
+      className="grid min-w-0 grid-cols-1 gap-6 rounded-sm p-4 transition-all duration-300 sm:p-6 lg:grid-cols-12 lg:gap-8 lg:p-8"
       style={{
         border: "1px solid var(--border)",
         borderLeft: "2px solid var(--accent)",
         backgroundColor: "rgba(255,255,255,0.02)",
       }}
-      onMouseEnter={(e) => {
-        e.currentTarget.style.transform = "scale(1.02)";
-        e.currentTarget.style.backgroundColor = "rgba(167,139,250,0.04)";
-        e.currentTarget.style.boxShadow = "0 0 30px rgba(167,139,250,0.06)";
-      }}
-      onMouseLeave={(e) => {
-        e.currentTarget.style.transform = "scale(1)";
-        e.currentTarget.style.backgroundColor = "rgba(255,255,255,0.02)";
-        e.currentTarget.style.boxShadow = "none";
+      whileHover={{
+        scale: 1.01,
+        backgroundColor: "rgba(167,139,250,0.04)",
+        boxShadow: "0 0 30px rgba(167,139,250,0.06)",
       }}
     >
-      {/* Header: status esquerda, ano direita */}
-      <div className="flex items-center justify-between">
-        <span
-          className="font-mono text-xs flex items-center gap-1.5"
-          style={{
-            color:
-              project.status === "WIP"
-                ? "var(--accent)"
-                : "var(--foreground-muted)",
-          }}
-        >
-          {project.status === "WIP" && (
-            <span
-              className="inline-block w-1.5 h-1.5 rounded-full"
-              style={{
-                backgroundColor: "var(--accent)",
-                animation: "pulse 1.5s ease-in-out infinite",
-              }}
-            />
-          )}
-          {project.status === "WIP" ? "● WIP" : `✓ ${doneLabel}`}
-        </span>
-        <span
-          className="font-mono text-xs"
-          style={{ color: "var(--foreground-muted)" }}
-        >
-          {project.year}
-        </span>
-      </div>
-
-      {/* Nome */}
-      <h3
-        className="font-mono font-bold tracking-wide uppercase"
-        style={{ color: "var(--foreground)", fontSize: "1rem" }}
+      <div
+        className="order-0 col-span-1 flex min-w-0 flex-wrap items-center justify-between gap-3 border-b pb-3 lg:col-span-12"
+        style={{ borderColor: "var(--border)" }}
       >
-        {project.name}
-      </h3>
-
-      {/* Descrição */}
-      <p
-        className="text-sm leading-relaxed"
-        style={{ color: "var(--foreground-muted)" }}
-      >
-        {project.description}
-      </p>
-
-      {/* Stack tags */}
-      <div className="flex flex-wrap gap-2">
-        {project.stack.map((tech) => (
+        <div
+          className={`flex min-w-0 flex-wrap items-center gap-2 ${identityOrder}`}
+        >
           <span
-            key={tech}
-            className="font-mono text-xs px-2 py-0.5 rounded-sm transition-all duration-200"
+            className="border px-2 py-0.5 font-mono text-[11px] font-semibold"
             style={{
-              color: "#c4b5fd",
-              border: "1px solid rgba(167,139,250,0.4)",
-              boxShadow: "0 0 6px rgba(167,139,250,0.15)",
-              backgroundColor: "transparent",
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.borderColor = "rgba(167,139,250,0.8)";
-              e.currentTarget.style.boxShadow =
-                "0 0 12px rgba(167,139,250,0.35)";
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.borderColor = "rgba(167,139,250,0.4)";
-              e.currentTarget.style.boxShadow =
-                "0 0 6px rgba(167,139,250,0.15)";
+              borderColor: "rgba(167,139,250,0.4)",
+              color: "var(--accent)",
+              backgroundColor: "rgba(167,139,250,0.08)",
             }}
           >
-            {tech}
+            {project.number}
           </span>
-        ))}
+          <span
+            className="font-mono text-[11px]"
+            style={{ color: "var(--foreground-muted)" }}
+          >
+            {project.category}
+          </span>
+        </div>
+        <div
+          className={`flex shrink-0 items-center gap-2 sm:gap-3 ${statusOrder}`}
+        >
+          <span
+            className="font-mono text-[11px]"
+            style={{
+              color:
+                project.status === "WIP"
+                  ? "var(--accent)"
+                  : "var(--foreground-muted)",
+            }}
+          >
+            {project.status === "WIP" ? "● WIP" : `✓ ${doneLabel}`}
+          </span>
+          <span
+            className="font-mono text-[11px]"
+            style={{ color: "var(--foreground-muted)" }}
+          >
+            {project.year}
+          </span>
+        </div>
       </div>
 
-      {/* Footer */}
+      <div className={`order-1 min-w-0 lg:col-span-6 ${previewOrder}`}>
+        <ProjectPreview project={project} copy={previewCopy} />
+      </div>
+
       <div
-        className="flex items-center justify-between mt-auto pt-2"
-        style={{ borderTop: "1px solid var(--border)" }}
+        className={`order-2 flex min-w-0 flex-col justify-between gap-6 ${informationOrder} lg:col-span-6`}
       >
-        <div className="flex items-center gap-4">
-          {project.repo && (
-            <a
-              href={project.repo}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-1.5 font-mono text-xs transition-colors duration-200"
-              style={{ color: "var(--foreground-muted)" }}
-              onMouseEnter={(e) =>
-                (e.currentTarget.style.color = "var(--foreground)")
-              }
-              onMouseLeave={(e) =>
-                (e.currentTarget.style.color = "var(--foreground-muted)")
-              }
+        <div className="flex min-w-0 flex-col gap-4">
+          <div className="flex min-w-0 flex-col gap-3">
+            <span
+              className="self-start border px-2 py-1 font-mono text-[10px]"
+              style={{
+                borderColor: "var(--border)",
+                color: "var(--foreground-muted)",
+                backgroundColor: "rgba(255,255,255,0.02)",
+              }}
             >
-              <FaGithub size={13} /> {repo}
-            </a>
-          )}
-          {project.deploy && (
-            <a
-              href={project.deploy}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-1.5 font-mono text-xs transition-colors duration-200"
-              style={{ color: "var(--foreground-muted)" }}
-              onMouseEnter={(e) =>
-                (e.currentTarget.style.color = "var(--foreground)")
-              }
-              onMouseLeave={(e) =>
-                (e.currentTarget.style.color = "var(--foreground-muted)")
-              }
+              {project.typeLabel}
+            </span>
+            <h3
+              id={`${project.slug}-title`}
+              className="font-display text-2xl sm:text-3xl"
+              style={{ color: "var(--foreground)" }}
             >
-              <ExternalLink size={13} /> {demo}
-            </a>
-          )}
+              {project.title}
+            </h3>
+            <p
+              className="mt-3 text-sm leading-relaxed"
+              style={{ color: "var(--foreground-muted)" }}
+            >
+              {project.description}
+            </p>
+          </div>
+
+          <ul className="flex flex-col gap-2 text-sm leading-relaxed">
+            {project.highlights.slice(0, 3).map((highlight) => (
+              <li
+                key={highlight}
+                className="flex min-w-0 items-start gap-2.5"
+                style={{ color: "var(--foreground-muted)" }}
+              >
+                <CheckCircle2
+                  aria-hidden="true"
+                  className="mt-0.5 size-4 shrink-0"
+                  style={{ color: "var(--accent)" }}
+                />
+                <span>{highlight}</span>
+              </li>
+            ))}
+          </ul>
+
+          <ul
+            aria-label={technologies}
+            className="flex flex-wrap gap-2 pt-1"
+          >
+            {project.stack.map((technology) => (
+              <li
+                key={technology}
+                className="rounded-sm border px-2.5 py-1 font-mono text-[10px] sm:text-[11px]"
+                style={{
+                  color: "var(--foreground-muted)",
+                  borderColor: "var(--border)",
+                  backgroundColor: "rgba(255,255,255,0.02)",
+                }}
+              >
+                {technology}
+              </li>
+            ))}
+          </ul>
         </div>
 
-        <Link
-          href={`/projects/${project.slug}`}
-          className="font-mono text-xs transition-all duration-200"
-          style={{ color: "var(--accent)" }}
+        <div
+          className="flex flex-wrap items-center justify-between gap-3 border-t pt-4"
+          style={{ borderColor: "var(--border)" }}
         >
-          ▶ {viewDetails}
-        </Link>
+          <div className="flex flex-wrap gap-2">
+            {project.repo && (
+              <a
+                href={project.repo}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-10 items-center gap-1.5 rounded-sm border px-3 py-2 font-mono text-xs transition-colors duration-200 hover:bg-white/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]"
+                style={{
+                  borderColor: "var(--border)",
+                  color: "var(--foreground)",
+                }}
+              >
+                <FaGithub aria-hidden="true" size={14} />
+                <span>{actions.repository}</span>
+                <ExternalLink aria-hidden="true" size={12} />
+              </a>
+            )}
+            {project.documentationUrl && (
+              <a
+                href={project.documentationUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-10 items-center gap-1.5 rounded-sm border px-3 py-2 font-mono text-xs transition-colors duration-200 hover:bg-white/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]"
+                style={{
+                  borderColor: "var(--border)",
+                  color: "var(--foreground)",
+                }}
+              >
+                <ExternalLink aria-hidden="true" size={14} />
+                <span>{actions.documentation}</span>
+              </a>
+            )}
+          </div>
+
+          <Link
+            href={`/projects/${project.slug}`}
+            aria-label={`${actions.details}: ${project.title}`}
+            className="group inline-flex min-h-10 items-center gap-1.5 py-2 font-mono text-xs transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]"
+            style={{ color: "var(--accent)" }}
+          >
+            <span>{actions.details}</span>
+            <ArrowRight
+              aria-hidden="true"
+              className="size-3.5 transition-transform group-hover:translate-x-0.5"
+            />
+          </Link>
+        </div>
       </div>
-    </motion.div>
+    </motion.article>
   );
 }
