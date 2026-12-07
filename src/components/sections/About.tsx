@@ -2,145 +2,169 @@
 
 import { motion, easeOut } from "framer-motion";
 
-const containerVariants = {
-  hidden: {},
-  visible: { transition: { staggerChildren: 0.2 } },
-};
+const pillarKeys = [
+  "modularArchitecture",
+  "fullStackDevelopment",
+  "codeQuality",
+] as const;
 
-const itemVariants = {
-  hidden: { opacity: 0, y: 16 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: easeOut } },
-};
-
-type Segment = { text: string; highlight: boolean };
-
-function highlight(text: string, keywords: string[]): Segment[] {
-  const escaped = keywords.map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
-  const regex = new RegExp(`(${escaped.join("|")})`, "gi");
-  const parts = text.split(regex);
-
-  return parts.map((part) => ({
-    text: part,
-    highlight: keywords.some((k) => k.toLowerCase() === part.toLowerCase()),
-  }));
-}
-
-function Highlighted({ text, keywords }: { text: string; keywords: string[] }) {
-  const segments = highlight(text, keywords);
-  return (
-    <>
-      {segments.map((seg, i) =>
-        seg.highlight ? (
-          <span key={i} style={{ color: "var(--accent)", fontWeight: 500 }}>
-            {seg.text}
-          </span>
-        ) : (
-          <span key={i}>{seg.text}</span>
-        ),
-      )}
-    </>
-  );
-}
-
-interface AboutProps {
+interface PillarCopy {
+  tag: string;
   title: string;
-  badge: string;
-  p1: string;
-  p1Keywords: string[];
-  p2: string;
-  p2Keywords: string[];
-  p3: string;
-  p3Keywords: string[];
+  description: string;
 }
 
-export default function About({
-  title,
-  badge,
-  p1,
-  p1Keywords,
-  p2,
-  p2Keywords,
-  p3,
-  p3Keywords,
-}: AboutProps) {
-  const paragraphs: { text: string; keywords: string[] }[] = [
-    {
-      text: p1,
-      keywords: p1Keywords,
-    },
-    {
-      text: p2,
-      keywords: p2Keywords,
-    },
-    {
-      text: p3,
-      keywords: p3Keywords,
-    },
+interface AboutCopy {
+  section: {
+    eyebrow: string;
+    title: string;
+  };
+  objective: {
+    label: string;
+    body: string;
+  };
+  profile: {
+    education: string;
+    languages: string;
+    focus: string;
+  };
+  pillars: Record<(typeof pillarKeys)[number], PillarCopy>;
+}
+
+const cardVariants = {
+  hidden: { opacity: 0, y: 16 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: easeOut } },
+};
+
+export default function About({ copy }: { copy: AboutCopy }) {
+  const profileItems = [
+    copy.profile.education,
+    copy.profile.languages,
+    copy.profile.focus,
   ];
 
   return (
-    <section id="sobre" className="relative z-10 py-20 px-6">
-      <div className="max-w-5xl mx-auto flex flex-col gap-12">
-        {/* Header */}
+    <section id="sobre" className="relative z-10 px-6 py-16 sm:py-20">
+      <div className="mx-auto flex max-w-5xl flex-col gap-8 sm:gap-10">
         <div className="flex items-center gap-4">
           <span
-            className="font-mono text-sm tracking-widest whitespace-nowrap"
+            className="whitespace-nowrap font-mono text-sm tracking-widest"
             style={{ color: "var(--accent)" }}
           >
-            ✦ {title}
+            ✦ {copy.section.eyebrow}
           </span>
           <div
-            className="flex-1 h-px"
+            aria-hidden="true"
+            className="h-px flex-1"
             style={{ backgroundColor: "var(--accent)", opacity: 0.4 }}
           />
         </div>
 
-        {/* Texto */}
-        <motion.div
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          className="flex flex-col gap-6"
-        >
-          {paragraphs.map(({ text, keywords }, i) => (
-            <motion.p
-              variants={itemVariants}
-              key={i}
-              className="text-sm leading-relaxed"
-              style={{ color: "var(--foreground-muted)" }}
+        <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-10">
+          <div className="flex min-w-0 flex-col gap-5 lg:col-span-5">
+            <h2
+              id="about-title"
+              className="font-display text-3xl font-bold leading-tight sm:text-4xl"
+              style={{ color: "var(--foreground)" }}
             >
-              <Highlighted text={text} keywords={keywords} />
-            </motion.p>
-          ))}
-        </motion.div>
+              {copy.section.title}
+            </h2>
 
-        {/* Badge */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.6 }}
-          className="flex justify-center"
-        >
-          <div
-            className="flex items-center gap-2 font-mono text-xs px-4 py-2 rounded-full"
-            style={{
-              border: "1px solid rgba(167,139,250,0.3)",
-              color: "var(--accent)",
-              backgroundColor: "rgba(167,139,250,0.05)",
-            }}
-          >
-            <span
-              className="inline-block w-1.5 h-1.5 rounded-full"
+            <article
+              aria-labelledby="about-objective-title"
+              className="rounded-sm border p-5"
               style={{
-                backgroundColor: "var(--accent)",
-                animation: "pulse 1.5s ease-in-out infinite",
+                borderColor: "var(--border)",
+                backgroundColor: "rgba(255,255,255,0.02)",
               }}
-            />
-            {badge}
+            >
+              <h3
+                id="about-objective-title"
+                className="mb-2 font-mono text-xs uppercase"
+                style={{ color: "var(--accent)" }}
+              >
+                {copy.objective.label}
+              </h3>
+              <p
+                className="text-sm leading-relaxed"
+                style={{ color: "var(--foreground-muted)" }}
+              >
+                {copy.objective.body}
+              </p>
+            </article>
+
+            <ul className="flex flex-col gap-2 pt-1 font-mono text-xs leading-relaxed">
+              {profileItems.map((item) => (
+                <li
+                  key={item}
+                  className="flex min-w-0 items-start gap-2"
+                  style={{ color: "var(--foreground-muted)" }}
+                >
+                  <span aria-hidden="true" style={{ color: "var(--accent)" }}>
+                    &gt;
+                  </span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
           </div>
-        </motion.div>
+
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={{
+              hidden: {},
+              visible: { transition: { staggerChildren: 0.12 } },
+            }}
+            className="flex min-w-0 flex-col gap-4 lg:col-span-7"
+          >
+            {pillarKeys.map((key, index) => {
+              const pillar = copy.pillars[key];
+
+              return (
+                <motion.article
+                  key={key}
+                  variants={cardVariants}
+                  aria-labelledby={`about-pillar-${key}-title`}
+                  className="flex min-w-0 flex-col gap-2 rounded-sm border border-border bg-[rgba(255,255,255,0.02)] p-5 transition-colors duration-200 hover:border-[rgba(167,139,250,0.45)] hover:bg-[rgba(167,139,250,0.035)] motion-reduce:transition-none"
+                >
+                  <div className="flex items-center justify-between gap-3">
+                    <span
+                      aria-hidden="true"
+                      className="font-display text-2xl"
+                      style={{
+                        color: "var(--accent)",
+                        opacity: index === 0 ? 1 : index === 1 ? 0.75 : 0.55,
+                      }}
+                    >
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                    <span
+                      className="text-right font-mono text-[10px] tracking-wider sm:text-xs"
+                      style={{ color: "var(--foreground-muted)" }}
+                    >
+                      {pillar.tag}
+                    </span>
+                  </div>
+                  <h3
+                    id={`about-pillar-${key}-title`}
+                    className="text-lg font-semibold"
+                    style={{ color: "var(--foreground)" }}
+                  >
+                    {pillar.title}
+                  </h3>
+                  <p
+                    className="text-sm leading-relaxed"
+                    style={{ color: "var(--foreground-muted)" }}
+                  >
+                    {pillar.description}
+                  </p>
+                </motion.article>
+              );
+            })}
+          </motion.div>
+        </div>
       </div>
     </section>
   );

@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Home, FolderGit2, Zap, Briefcase, Mail, User } from "lucide-react";
-import { FaGithub } from "react-icons/fa";
+import { Home, FolderGit2, Zap, GraduationCap, Mail, User } from "lucide-react";
 import { motion } from "framer-motion";
 import { useRouter, usePathname } from "next/navigation";
 import { useLocale } from "next-intl";
@@ -22,11 +21,10 @@ export default function Header() {
     { label: t("projects"), href: "#projetos", icon: <FolderGit2 size={16} /> },
     { label: t("skills"), href: "#skills", icon: <Zap size={16} /> },
     { label: t("about"), href: "#sobre", icon: <User size={16} /> },
-    { label: t("github"), href: "#github", icon: <FaGithub size={16} /> },
     {
-      label: t("experience"),
-      href: "#experiencia",
-      icon: <Briefcase size={16} />,
+      label: t("development"),
+      href: "#development",
+      icon: <GraduationCap size={16} />,
     },
     { label: t("contact"), href: "#contato", icon: <Mail size={16} /> },
   ];
@@ -50,8 +48,7 @@ export default function Header() {
         "projetos",
         "skills",
         "sobre",
-        "github",
-        "experiencia",
+        "development",
         "contato",
       ];
       for (const id of [...sections].reverse()) {
