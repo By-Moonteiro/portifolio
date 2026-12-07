@@ -2,24 +2,51 @@
   "hero": {
     "title": "Moonteiro",
     "role": "Backend & Full Stack Developer",
-    "description": "From backend to frontend, building web solutions with a focus on architecture, integration, and code quality.",
+    "description": "I build web applications by integrating interfaces, APIs, and databases, with stronger familiarity in backend development and a focus on code organization and quality.",
     "downloadCV": "Download CV",
     "viewProjects": "View Projects"
   },
   "about": {
-    "title": "ABOUT",
-    "badge": "Under construction — heading to my first job in the field",
-    "p1": "I started my programming journey in February 2025. But only began dedicating myself for real in October 2025. Since then, I've maintained consistency and built real projects that solve real problems.",
-    "p1Keywords": "February 2025,October 2025,consistency,real projects,real problems",
-    "p2": "Today my focus is on backend with Node.js, NestJS, PostgreSQL and Prisma, building APIs and products with scalable architecture. In parallel, I evolve on the frontend with React, Next.js and Tailwind.",
-    "p2Keywords": "Node.js,NestJS,PostgreSQL,Prisma,React,Next.js,Tailwind",
-    "p3": "My goal is to grow as a backend or full stack developer, strengthening fundamentals, architecture, integrations, tests and software best practices.",
-    "p3Keywords": "backend,full stack,fundamentals,architecture,integrations,tests,best practices"
+    "section": {
+      "eyebrow": "ABOUT",
+      "title": "Engineering Foundations and Practices"
+    },
+    "objective": {
+      "label": "PROFESSIONAL OBJECTIVE",
+      "body": "I am seeking internship or junior opportunities in Backend or Full-Stack development. I am more familiar with backend and want to contribute to building complete applications, collaborate with teams, and continue growing professionally."
+    },
+    "profile": {
+      "education": "Education: Software Engineering · UNINTER",
+      "languages": "Languages: Portuguese (Native), English (Basic)",
+      "focus": "Focus: Building complete applications and continuing to grow"
+    },
+    "pillars": {
+      "modularArchitecture": {
+        "tag": "CODE STRUCTURE",
+        "title": "Modular Architecture",
+        "description": "I aim to organize applications into modules and separate responsibilities across layers, using structures that make the code easier to maintain and understand."
+      },
+      "fullStackDevelopment": {
+        "tag": "FULL-STACK INTEGRATION",
+        "title": "Full-Stack Development",
+        "description": "I build projects that connect interfaces, APIs, and relational databases, seeking to understand and integrate the different parts of an application."
+      },
+      "codeQuality": {
+        "tag": "RELIABILITY",
+        "title": "Code Quality",
+        "description": "I have applied strong typing, data validation, and error handling in my projects, aiming for code that is more consistent, predictable, and easier to test."
+      }
+    }
   },
   "contact": {
     "title": "CONTACT",
-    "heading": "Let's talk?",
-    "subheading": "Open to opportunities and collaborations."
+    "heading": "Let's build something together.",
+    "subheading": "I am seeking my first opportunity in Full-Stack development. I am more familiar with backend and want to help build complete applications, collaborate with teams, and continue growing professionally.",
+    "availability": "Open to opportunities · internship / junior roles",
+    "copyEmail": "Copy email",
+    "emailCopied": "Email copied",
+    "emailCopyFailed": "Copy failed",
+    "downloadCV": "Download CV"
   },
   "skills": {
     "title": "SKILLS",
@@ -44,6 +71,82 @@
     "degree": "Software Engineering",
     "period": "2026 → In progress"
   },
+  "development": {
+    "section": {
+      "eyebrow": "EDUCATION",
+      "title": "Education and Learning",
+      "description": "My academic education, courses, and independent studies are complemented by hands-on projects and the continuous development of my skills."
+    },
+    "education": {
+      "category": "ACADEMIC BACKGROUND",
+      "status": "IN PROGRESS",
+      "course": "Software Engineering",
+      "institution": "UNINTER",
+      "institutionLabel": "INSTITUTION",
+      "degreeTypeLabel": "DEGREE TYPE",
+      "degreeType": "Undergraduate degree",
+      "description": "Software Engineering degree focused on software development and computer science fundamentals.",
+      "footerStatus": "Degree in progress"
+    },
+    "learning": {
+      "category": "CONTINUOUS LEARNING",
+      "status": "IN PROGRESS",
+      "title": "Courses and Studies",
+      "description": "Courses and independent studies focused on continuously developing web development skills, complementing academic education and hands-on projects.",
+      "provider": "Origamid",
+      "courses": {
+        "uiDesign": {
+          "title": "UI Design for Beginners",
+          "status": "IN PROGRESS"
+        },
+        "tailwindCss": {
+          "title": "Tailwind CSS",
+          "status": "PLANNED"
+        },
+        "nextjs": {
+          "title": "Next.js",
+          "status": "PLANNED"
+        }
+      },
+      "footerLabel": "Learning Path",
+      "footerValue": "In progress"
+    },
+    "certifications": {
+      "category": "CERTIFICATIONS",
+      "count": "02 COMPLETED",
+      "title": "Completed Certifications",
+      "description": "Completed certifications and courses that represent acquired knowledge and relevant skills in my ongoing development in web development.",
+      "completed": "Completed",
+      "provider": "Origamid",
+      "certificates": {
+        "reactTypeScript": {
+          "title": "React with TypeScript"
+        },
+        "reactComplete": {
+          "title": "Complete React"
+        }
+      },
+      "footerLabel": "Selected List"
+    },
+    "github": {
+      "title": "GitHub Activity",
+      "context": "Personal projects and repositories",
+      "loading": "Loading GitHub activity...",
+      "heatmapLabel": "Daily contributions for the last 365 days",
+      "contributionIntensity": "Contribution intensity",
+      "dayTooltip": {
+        "singular": "{date}: {count} contribution",
+        "plural": "{date}: {count} contributions"
+      },
+      "less": "Less",
+      "more": "More",
+      "totalContributions": "Total contributions (12 months)",
+      "publicRepositories": "Public repositories",
+      "noContributions": "No public contributions were recorded in this period.",
+      "contributionsUnavailable": "Contribution data is temporarily unavailable.",
+      "repositoriesUnavailable": "Repository data is temporarily unavailable."
+    }
+  },
   "github": {
     "title": "GITHUB",
     "contributions": "Contributions",
@@ -57,21 +160,105 @@
     "contributionsTooltip": "contributions"
   },
   "projects": {
-    "title": "PROJECTS",
+    "section": {
+      "eyebrow": "PROJECTS",
+      "title": "Featured projects",
+      "count": "02 FULL-STACK & API PROJECTS",
+      "note": "REAL IMPLEMENTATIONS",
+      "technologies": "Technologies"
+    },
     "filters": {
       "all": "All",
       "fullstack": "Full Stack",
       "backend": "Backend"
     },
-    "viewDetails": "View details",
-    "repo": "Repo",
-    "demo": "View Online",
-    "items": {
-      "ecommerce": {
-        "description": "REST API for managing users, categories, products, and orders, with data validation and transactional stock handling."
+    "actions": {
+      "repository": "Repository",
+      "documentation": "API documentation",
+      "details": "View Details",
+      "close": "Close details",
+      "backToProjects": "Back to projects"
+    },
+    "bookshelf": {
+      "number": "PROJECT 02",
+      "category": "FULL-STACK APPLICATION",
+      "type": "NEXT.JS + NESTJS",
+      "title": "Bookshelf — My Reading List",
+      "description": "A web application for organizing a personal reading list, with a Next.js interface integrated with a REST API.",
+      "highlights": {
+        "createEdit": "Create, list, edit, and delete books.",
+        "readingStatus": "Filter the list by reading status.",
+        "validation": "Shared create and edit form with validation.",
+        "integration": "Next.js frontend integrated with a NestJS REST API."
       },
-      "bookshelf": {
-        "description": "Full Stack application for managing a personal library, allowing users to add books, track reading progress, and record ratings."
+      "preview": {
+        "frameLabel": "My Library",
+        "newBook": "New Book",
+        "filters": {
+          "all": "All (12)",
+          "wantToRead": "Want to read (4)",
+          "reading": "Reading (2)",
+          "read": "Read (6)"
+        },
+        "books": {
+          "first": {
+            "title": "Designing Data-Intensive Applications",
+            "author": "Martin Kleppmann",
+            "status": "Reading"
+          },
+          "second": {
+            "title": "Clean Architecture",
+            "author": "Robert C. Martin",
+            "status": "Read"
+          },
+          "third": {
+            "title": "Database Internals",
+            "author": "Alex Petrov",
+            "status": "Want to read"
+          }
+        },
+        "formTitle": "BOOK ENTRY",
+        "schemaStatus": "ZOD SCHEMA VALIDATED",
+        "fields": {
+          "title": "TITLE",
+          "author": "AUTHOR",
+          "status": "READING STATUS",
+          "rating": "OPTIONAL RATING"
+        },
+        "values": {
+          "title": "Refactoring",
+          "author": "Martin Fowler",
+          "status": "Reading",
+          "rating": "5/5 ★"
+        },
+        "footer": "State synchronized via URL",
+        "database": "Prisma + PostgreSQL"
+      }
+    },
+    "ecommerceApi": {
+      "number": "PROJECT 01",
+      "category": "REST BACKEND API",
+      "type": "NESTJS + POSTGRESQL",
+      "title": "E-commerce API",
+      "description": "A REST API for managing users, categories, products, and orders.",
+      "highlights": {
+        "management": "Create, retrieve, update, and delete users, categories, and products.",
+        "orders": "Create and retrieve orders, with stock updates and cancellation.",
+        "authentication": "JWT authentication and data validation with Zod.",
+        "documentation": "Interactive documentation with OpenAPI and Scalar."
+      },
+      "preview": {
+        "routeListLabel": "EXISTING ROUTES",
+        "created": "201 CREATED",
+        "authToken": "Bearer [JWT Token]",
+        "requestLabel": "REQUEST BODY (JSON)",
+        "responseLabel": "RESPONSE (201 CREATED)",
+        "guardLabel": "GUARD:",
+        "transactionLabel": "TRANSACTION:",
+        "guardValue": "JwtAuthGuard",
+        "transactionValue": "Prisma $transaction",
+        "footer": "NestJS REST API · PostgreSQL",
+        "runtime": "Docker Compose"
       }
     },
     "done": "Completed"
@@ -81,9 +268,11 @@
     "projects": "projects",
     "skills": "skills",
     "about": "about",
-    "github": "github",
-    "experience": "experience",
+    "development": "education",
     "contact": "contact"
+  },
+  "footer": {
+    "backToTop": "Back to top"
   },
   "ecommerce": {
     "back": "back to portfolio",

@@ -1,6 +1,6 @@
 <div align="center">
 
-# Moonteiro — Portifólio
+# Moonteiro — Portfólio
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
@@ -16,35 +16,38 @@
 
 ## Sobre
 
-Portifólio pessoal desenvolvido com **Next.js + TypeScript**, com foco em organização de código, manutenção e evolução contínua.
+Portfólio pessoal desenvolvido com Next.js e TypeScript, voltado à apresentação dos meus projetos, conhecimentos e evolução como desenvolvedor.
 
-Meu posicionamento profissional é **full stack**, com **maior foco em backend**.  
-Este projeto representa minha camada de apresentação no frontend, priorizando clareza e estrutura.
+Meu posicionamento profissional é Full Stack, com maior foco em backend.
 
-Acesse o portifólio online em: `https://moonteiro.com.br/`
+Acesse o portfólio online em: `https://moonteiro.com.br/`
 
 ---
 
 ## Preview
 
 <details open>
-<summary>Sessão do Hero</summary>
+<summary>Seção Hero</summary>
 
 <br/>
 
 <div align="center">
-  <img src="./public/preview/cover.png" alt="Portfolio Preview" width="600"/>
+  <img src="./public/preview/cover.png" alt="Captura da seção Hero do portfólio" width="600"/>
 </div>
 
 </details>
 
 ## Principais pontos
 
-- Projeto bilíngue com **next-intl** (pt/en)
-- Integração com API externa do **GitHub**
+- Interface bilíngue (português e inglês) com next-intl, utilizando português como idioma padrão
+
+- Projetos com filtros por categoria, previews interativos e páginas de detalhes para Bookshelf e E-commerce API
+
+- Seção de formação e aprendizado, com cursos em andamento e certificados
+
+- Atividade do GitHub: contagem de repositórios públicos via API REST e heatmap de contribuições dos últimos 365 dias via serviço externo
+
 - Código organizado por responsabilidade
-- Commits padronizados com **Conventional Commits**
-- Base pronta para expansão de conteúdo e features
 
 ---
 
@@ -67,17 +70,31 @@ Acesse o portifólio online em: `https://moonteiro.com.br/`
 
 ```
 .
-├── messages/            # textos de internacionalização (pt/en)
+├── messages/
+│   ├── en.json
+│   └── pt.json
 ├── public/
-│   ├── preview/         # Imagens de preview do portfólio
-│   ├── projetos/        # Logos dos projetos
-│   └── ...._cv.pdf      # CV em PDF
+│   ├── preview/cover.png
+│   ├── projetos/ecommerce-api-icon.svg
+│   └── wagner_monteiro_cv.pdf
 ├── src/
-│   ├── app/             # rotas e estrutura principal (App Router)
-│   ├── components/      # componentes reutilizáveis de UI
-│   ├── i18n/            # configuração de localização
-│   ├── lib/             # utilitários e integrações (ex.: API)
-│   └── proxy.ts         # camada de apoio para requests
+│   ├── app/[locale]/
+│   │   ├── projects/
+│   │   │   ├── bookshelf/
+│   │   │   └── ecommerce/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── robots.ts
+│   │   └── sitemap.ts
+│   ├── components/
+│   │   ├── layout/
+│   │   └── sections/
+│   │       ├── development/
+│   │       ├── projects/
+│   │       └── skills/
+│   ├── i18n/
+│   ├── lib/github.ts
+│   └── proxy.ts
 ├── eslint.config.mjs
 ├── next.config.ts
 ├── package.json
@@ -99,7 +116,13 @@ pnpm dev
 
 Acesse: `http://localhost:3000`
 
-> Também funciona com `npm install` + `npm run dev`.
+---
+
+## Scripts
+
+- `pnpm lint`
+- `pnpm build`
+- `pnpm start` (após executar o build)
 
 ---
 

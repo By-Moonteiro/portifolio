@@ -2,24 +2,51 @@
   "hero": {
     "title": "Moonteiro",
     "role": "Desenvolvedor Backend & Full Stack",
-    "description": "Do backend ao frontend, construindo soluções web com atenção à arquitetura, integração e qualidade de código.",
+    "description": "Desenvolvo aplicações web integrando interfaces, APIs e bancos de dados, com maior familiaridade em backend e atenção à organização e qualidade do código.",
     "downloadCV": "Baixar CV",
     "viewProjects": "Ver Projetos"
   },
   "about": {
-    "title": "SOBRE",
-    "badge": "Em construção — rumo ao primeiro trabalho na área",
-    "p1": "Comecei minha jornada na programação em Fevereiro de 2025. Mas só comecei a me dedicar de fato em outubro de 2025. Desde então, mantenho consistência e construo projetos reais, que resolvem problemas reais.",
-    "p1Keywords": "Fevereiro de 2025,outubro de 2025,consistência,projetos reais,problemas reais",
-    "p2": "Hoje meu foco está em backend com Node.js, NestJS, PostgreSQL e Prisma, construindo APIs e produtos com arquitetura escalável. Paralelamente, evoluo no frontend com React, Next.js e Tailwind.",
-    "p2Keywords": "Node.js,NestJS,PostgreSQL,Prisma,React,Next.js,Tailwind",
-    "p3": "Meu objetivo é crescer como desenvolvedor backend ou full stack, fortalecendo base, arquitetura, integrações, testes e boas práticas de software.",
-    "p3Keywords": "backend,full stack,base,arquitetura,integrações,testes,boas práticas"
+    "section": {
+      "eyebrow": "SOBRE",
+      "title": "Fundamentos e Práticas de Engenharia"
+    },
+    "objective": {
+      "label": "OBJETIVO PROFISSIONAL",
+      "body": "Busco oportunidades de estágio ou nível júnior em desenvolvimento Backend ou Full Stack. Tenho maior familiaridade com backend e quero contribuir na construção de aplicações completas, colaborar com equipes e continuar evoluindo profissionalmente."
+    },
+    "profile": {
+      "education": "Formação: Engenharia de Software · UNINTER",
+      "languages": "Idiomas: Português (Nativo), Inglês (Básico)",
+      "focus": "Foco: Desenvolvimento de aplicações completas e evolução contínua"
+    },
+    "pillars": {
+      "modularArchitecture": {
+        "tag": "ESTRUTURA DO CÓDIGO",
+        "title": "Arquitetura Modular",
+        "description": "Busco organizar aplicações em módulos e separar responsabilidades entre as camadas, utilizando estruturas que facilitem a manutenção e a compreensão do código."
+      },
+      "fullStackDevelopment": {
+        "tag": "INTEGRAÇÃO FULL STACK",
+        "title": "Desenvolvimento Full Stack",
+        "description": "Desenvolvo projetos que conectam interfaces, APIs e bancos de dados relacionais, buscando compreender e integrar as diferentes partes de uma aplicação."
+      },
+      "codeQuality": {
+        "tag": "CONFIABILIDADE",
+        "title": "Qualidade de Código",
+        "description": "Tenho aplicado tipagem forte, validação de dados e tratamento de erros nos meus projetos, buscando código mais consistente, previsível e fácil de testar."
+      }
+    }
   },
   "contact": {
     "title": "CONTATO",
-    "heading": "Vamos conversar?",
-    "subheading": "Aberto a oportunidades e colaborações."
+    "heading": "Vamos construir algo juntos.",
+    "subheading": "Busco minha primeira oportunidade em desenvolvimento Full Stack. Tenho maior familiaridade com backend e quero contribuir na construção de aplicações completas, colaborar com equipes e continuar evoluindo profissionalmente.",
+    "availability": "Aberto a oportunidades · estágio / júnior",
+    "copyEmail": "Copiar e-mail",
+    "emailCopied": "E-mail copiado",
+    "emailCopyFailed": "Falha ao copiar",
+    "downloadCV": "Baixar currículo"
   },
   "skills": {
     "title": "SKILLS",
@@ -44,6 +71,82 @@
     "degree": "Engenharia de Software",
     "period": "2026 → Em andamento"
   },
+  "development": {
+    "section": {
+      "eyebrow": "FORMAÇÃO",
+      "title": "Formação e Aprendizado",
+      "description": "Minha formação acadêmica, cursos e estudos independentes são complementados pelo desenvolvimento de projetos práticos e pela evolução contínua das minhas habilidades."
+    },
+    "education": {
+      "category": "FORMAÇÃO ACADÊMICA",
+      "status": "EM ANDAMENTO",
+      "course": "Engenharia de Software",
+      "institution": "UNINTER",
+      "institutionLabel": "INSTITUIÇÃO",
+      "degreeTypeLabel": "TIPO DE FORMAÇÃO",
+      "degreeType": "Graduação",
+      "description": "Graduação em Engenharia de Software, com foco na formação em desenvolvimento de software e fundamentos da computação.",
+      "footerStatus": "Graduação em andamento"
+    },
+    "learning": {
+      "category": "APRENDIZADO CONTÍNUO",
+      "status": "EM ANDAMENTO",
+      "title": "Cursos e Estudos",
+      "description": "Cursos e estudos independentes voltados ao desenvolvimento contínuo de habilidades em desenvolvimento web, complementando a formação acadêmica e a prática com projetos.",
+      "provider": "Origamid",
+      "courses": {
+        "uiDesign": {
+          "title": "UI Design para Iniciantes",
+          "status": "EM ANDAMENTO"
+        },
+        "tailwindCss": {
+          "title": "Tailwind CSS",
+          "status": "PLANEJADO"
+        },
+        "nextjs": {
+          "title": "Next.js",
+          "status": "PLANEJADO"
+        }
+      },
+      "footerLabel": "Trilha de Aprendizado",
+      "footerValue": "Em evolução"
+    },
+    "certifications": {
+      "category": "CERTIFICAÇÕES",
+      "count": "02 CONCLUÍDAS",
+      "title": "Certificações Concluídas",
+      "description": "Certificações e cursos concluídos que representam conhecimentos adquiridos e competências relevantes para minha evolução como desenvolvedor Full-Stack.",
+      "completed": "Concluído",
+      "provider": "Origamid",
+      "certificates": {
+        "reactTypeScript": {
+          "title": "React com TypeScript"
+        },
+        "reactComplete": {
+          "title": "React Completo"
+        }
+      },
+      "footerLabel": "Lista Selecionada"
+    },
+    "github": {
+      "title": "Atividade no GitHub",
+      "context": "Projetos e repositórios pessoais",
+      "loading": "Carregando atividade do GitHub...",
+      "heatmapLabel": "Contribuições diárias dos últimos 365 dias",
+      "contributionIntensity": "Intensidade das contribuições",
+      "dayTooltip": {
+        "singular": "{date}: {count} contribuição",
+        "plural": "{date}: {count} contribuições"
+      },
+      "less": "Menos",
+      "more": "Mais",
+      "totalContributions": "Contribuições totais (12 meses)",
+      "publicRepositories": "Repositórios públicos",
+      "noContributions": "Nenhuma contribuição pública registrada neste período.",
+      "contributionsUnavailable": "Os dados de contribuições estão temporariamente indisponíveis.",
+      "repositoriesUnavailable": "Os dados de repositórios estão temporariamente indisponíveis."
+    }
+  },
   "github": {
     "title": "GITHUB",
     "contributions": "Contribuições",
@@ -57,21 +160,105 @@
     "contributionsTooltip": "contribuições"
   },
   "projects": {
-    "title": "PROJETOS",
+    "section": {
+      "eyebrow": "PROJETOS",
+      "title": "Projetos em destaque",
+      "count": "02 PROJETOS FULL-STACK E API",
+      "note": "IMPLEMENTAÇÕES REAIS",
+      "technologies": "Tecnologias"
+    },
     "filters": {
       "all": "Todos",
       "fullstack": "Full Stack",
       "backend": "Backend"
     },
-    "viewDetails": "Ver detalhes",
-    "repo": "Repo",
-    "demo": "Ver Online",
-    "items": {
-      "ecommerce": {
-        "description": "API REST para gerenciamento de usuários, categorias, produtos e pedidos, com validação de dados e controle transacional de estoque."
+    "actions": {
+      "repository": "Repositório",
+      "documentation": "Documentação API",
+      "details": "Ver Detalhes",
+      "close": "Fechar detalhes",
+      "backToProjects": "Voltar aos projetos"
+    },
+    "bookshelf": {
+      "number": "PROJETO 02",
+      "category": "APLICAÇÃO FULL-STACK",
+      "type": "NEXT.JS + NESTJS",
+      "title": "Bookshelf — Minha Estante",
+      "description": "Aplicação web para organizar uma lista pessoal de leitura, com interface em Next.js integrada a uma API REST.",
+      "highlights": {
+        "createEdit": "Cadastro, listagem, edição e exclusão de livros.",
+        "readingStatus": "Filtro da lista por status de leitura.",
+        "validation": "Formulário compartilhado para criação e edição, com validação.",
+        "integration": "Front-end em Next.js integrado a uma API REST em NestJS."
       },
-      "bookshelf": {
-        "description": "Aplicação Full Stack para gerenciamento de uma biblioteca pessoal, permitindo cadastrar livros, acompanhar o progresso de leitura e registrar avaliações."
+      "preview": {
+        "frameLabel": "Minha Estante",
+        "newBook": "Novo Livro",
+        "filters": {
+          "all": "Todos (12)",
+          "wantToRead": "Quero ler (4)",
+          "reading": "Lendo (2)",
+          "read": "Lido (6)"
+        },
+        "books": {
+          "first": {
+            "title": "Designing Data-Intensive Applications",
+            "author": "Martin Kleppmann",
+            "status": "Lendo"
+          },
+          "second": {
+            "title": "Clean Architecture",
+            "author": "Robert C. Martin",
+            "status": "Lido"
+          },
+          "third": {
+            "title": "Database Internals",
+            "author": "Alex Petrov",
+            "status": "Quero ler"
+          }
+        },
+        "formTitle": "CADASTRO DE LIVRO",
+        "schemaStatus": "SCHEMA ZOD VALIDADO",
+        "fields": {
+          "title": "TÍTULO",
+          "author": "AUTOR",
+          "status": "STATUS DE LEITURA",
+          "rating": "AVALIAÇÃO OPCIONAL"
+        },
+        "values": {
+          "title": "Refactoring",
+          "author": "Martin Fowler",
+          "status": "Lendo",
+          "rating": "5/5 ★"
+        },
+        "footer": "Estado sincronizado via URL",
+        "database": "Prisma + PostgreSQL"
+      }
+    },
+    "ecommerceApi": {
+      "number": "PROJETO 01",
+      "category": "API REST BACKEND",
+      "type": "NESTJS + POSTGRESQL",
+      "title": "E-commerce API",
+      "description": "API REST para gerenciamento de usuários, categorias, produtos e pedidos.",
+      "highlights": {
+        "management": "Operações de criação, consulta, atualização e remoção para usuários, categorias e produtos.",
+        "orders": "Criação e consulta de pedidos, com atualização de estoque e cancelamento.",
+        "authentication": "Autenticação JWT e validação de dados com Zod.",
+        "documentation": "Documentação interativa com OpenAPI e Scalar."
+      },
+      "preview": {
+        "routeListLabel": "ROTAS EXISTENTES",
+        "created": "201 CREATED",
+        "authToken": "Bearer [JWT Token]",
+        "requestLabel": "CORPO DA REQUISIÇÃO (JSON)",
+        "responseLabel": "RESPOSTA (201 CREATED)",
+        "guardLabel": "GUARD:",
+        "transactionLabel": "TRANSAÇÃO:",
+        "guardValue": "JwtAuthGuard",
+        "transactionValue": "Prisma $transaction",
+        "footer": "NestJS REST API · PostgreSQL",
+        "runtime": "Docker Compose"
       }
     },
     "done": "Concluído"
@@ -81,9 +268,11 @@
     "projects": "projetos",
     "skills": "skills",
     "about": "sobre",
-    "github": "github",
-    "experience": "experiência",
+    "development": "formação",
     "contact": "contato"
+  },
+  "footer": {
+    "backToTop": "Voltar ao topo"
   },
   "ecommerce": {
     "back": "voltar ao portfólio",
