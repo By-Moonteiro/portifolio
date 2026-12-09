@@ -292,16 +292,21 @@
       "Server-side total calculation and unit-price snapshot at purchase time",
       "Stock deduction when creating an order and restoration on cancellation",
       "Data and environment validation with Zod",
+      "JWT Access Token authentication, global route protection with AuthGuard, and explicit definition of public routes",
       "Password hashing with Argon2 and global exception handling"
     ],
     "architecture": "Architecture",
     "architectureDesc": "The application is organized into domain modules and uses the Repository pattern to separate services from persistence. Order operations use transactions to keep order and stock data consistent.",
     "flow": "Controller → Service → Abstract Repository → Prisma Repository → PostgreSQL",
     "limitations": "Current scope",
-    "limitationsDesc": "The project does not implement authentication or authorization. It was built to demonstrate backend concepts and should not be used in production with real data without the necessary protections.",
+    "limitationsDesc": "Authentication uses a JWT Access Token. There is no Refresh Token implementation or role- or permission-based access control (authorization).",
     "endpoints": "Key endpoints",
     "endpointsDesc": "Main operations available in the API, grouped by resource. Check the interactive documentation for parameters and response formats.",
     "endpointGroups": [
+      {
+        "name": "Authentication",
+        "routes": "POST /auth/login"
+      },
       {
         "name": "Users",
         "routes": "POST /users · GET /users · GET /users/:id · PUT /users/:id · DELETE /users/:id"

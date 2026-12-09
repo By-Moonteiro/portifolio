@@ -21,6 +21,7 @@ const stack = [
   "Fastify",
   "Zod",
   "Argon2",
+  "JWT",
   "Docker Compose",
   "pnpm",
 ];

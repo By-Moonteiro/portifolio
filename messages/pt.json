@@ -292,16 +292,21 @@
       "Cálculo do total no servidor e registro do preço unitário no momento da compra",
       "Baixa de estoque na criação do pedido e reposição no cancelamento",
       "Validação de dados e variáveis de ambiente com Zod",
+      "Autenticação com JWT Access Token, proteção global das rotas por AuthGuard e definição explícita de rotas públicas",
       "Hash de senhas com Argon2 e tratamento global de exceções"
     ],
     "architecture": "Arquitetura",
     "architectureDesc": "A aplicação é organizada em módulos de domínio e utiliza o padrão Repository para separar os serviços da persistência. As operações de pedido utilizam transações para manter pedido e estoque consistentes.",
     "flow": "Controller → Service → Abstract Repository → Prisma Repository → PostgreSQL",
     "limitations": "Escopo atual",
-    "limitationsDesc": "O projeto não implementa autenticação nem autorização. Foi desenvolvido para demonstrar conceitos de backend e não deve ser usado em produção com dados reais sem as proteções necessárias.",
+    "limitationsDesc": "A autenticação utiliza JWT Access Token. Não há implementação de Refresh Token nem controle de acesso baseado em papéis ou permissões (autorização).",
     "endpoints": "Endpoints principais",
     "endpointsDesc": "Principais operações disponíveis na API, agrupadas por recurso. Consulte a documentação interativa para ver os parâmetros e os formatos de resposta.",
     "endpointGroups": [
+      {
+        "name": "Autenticação",
+        "routes": "POST /auth/login"
+      },
       {
         "name": "Usuários",
         "routes": "POST /users · GET /users · GET /users/:id · PUT /users/:id · DELETE /users/:id"
