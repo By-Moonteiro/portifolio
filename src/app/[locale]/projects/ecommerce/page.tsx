@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
+import { getPathname, routing } from "@/i18n/routing";
 import EcommerceProjectPage from "./EcommerceClient";
 
 export async function generateMetadata({
@@ -9,16 +10,28 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "ecommerce" });
+  const typedLocale = locale as (typeof routing.locales)[number];
+  const projectPath = "/projects/ecommerce";
+  const canonical = getPathname({ locale: typedLocale, href: projectPath });
 
   return {
     title: "E-commerce API",
     description: t("description"),
     alternates: {
-      canonical: `/${locale}/projects/ecommerce`,
+      canonical,
       languages: {
-        pt: "/pt/projects/ecommerce",
-        en: "/en/projects/ecommerce",
+        pt: getPathname({ locale: "pt", href: projectPath }),
+        en: getPathname({ locale: "en", href: projectPath }),
       },
+    },
+    openGraph: {
+      type: "website",
+      url: canonical,
+      siteName: "Moonteiro",
+      locale: typedLocale === "pt" ? "pt_BR" : "en_US",
+      title: "E-commerce API",
+      description: t("description"),
+      images: [{ url: "/preview/cover.png", width: 1878, height: 909 }],
     },
   };
 }

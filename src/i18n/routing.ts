@@ -4,6 +4,9 @@ import { createNavigation } from "next-intl/navigation";
 export const routing = defineRouting({
   locales: ["pt", "en"],
   defaultLocale: "pt",
+  localePrefix: "as-needed",
+  localeDetection: false,
 });
 
-export const { Link } = createNavigation(routing);
+export const { Link, getPathname, usePathname, useRouter } =
+  createNavigation(routing);

@@ -6,7 +6,7 @@ import StarField from "@/components/layout/StarField";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { routing } from "@/i18n/routing";
+import { getPathname, routing } from "@/i18n/routing";
 import { SITE_URL } from "@/lib/site";
 
 const syne = Syne({
@@ -27,6 +27,8 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "hero" });
+  const typedLocale = locale as (typeof routing.locales)[number];
+  const homePath = getPathname({ locale: typedLocale, href: "/" });
 
   return {
     metadataBase: new URL(SITE_URL),
@@ -36,12 +38,16 @@ export async function generateMetadata({
     },
     description: t("description"),
     alternates: {
-      canonical: `/${locale}`,
-      languages: { pt: "/pt", en: "/en", "x-default": "/pt" },
+      canonical: homePath,
+      languages: {
+        pt: getPathname({ locale: "pt", href: "/" }),
+        en: getPathname({ locale: "en", href: "/" }),
+        "x-default": getPathname({ locale: "pt", href: "/" }),
+      },
     },
     openGraph: {
       type: "website",
-      url: `/${locale}`,
+      url: homePath,
       siteName: "Moonteiro",
       locale: locale === "pt" ? "pt_BR" : "en_US",
       title: `Moonteiro | ${t("role")}`,

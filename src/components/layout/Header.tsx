@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { Home, FolderGit2, Zap, GraduationCap, Mail, User } from "lucide-react";
 import { motion } from "framer-motion";
-import { useRouter, usePathname } from "next/navigation";
+import { usePathname, useRouter } from "@/i18n/routing";
 import { useLocale } from "next-intl";
 import { useTranslations } from "next-intl";
 
@@ -103,8 +103,7 @@ export default function Header() {
             <button
               key={l}
               onClick={() => {
-                const newPath = pathname.replace(`/${locale}`, `/${l}`);
-                router.push(newPath);
+                router.push(pathname, { locale: l });
               }}
               className="font-mono text-xs px-3 py-1.5 rounded-full transition-all duration-200"
               style={{
